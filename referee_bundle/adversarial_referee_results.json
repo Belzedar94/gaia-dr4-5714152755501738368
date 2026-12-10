@@ -1,0 +1,83 @@
+{
+  "target": {
+    "gaia_dr4_source_id": 5714152755501738368,
+    "gaia_dr3_source_id": 5714152755501738368,
+    "twomass_id": "2MASS J08022996-1911284",
+    "rosat_id": "1RXS J080229.6-191133",
+    "erosita_id": "1eRASS J080229.7-191128",
+    "asas_id": "ASAS 080230-1911.5",
+    "ra_deg": 120.624801,
+    "dec_deg": -19.191184,
+    "b_deg": 6.12,
+    "distance_pc": 546.0,
+    "distance_err_pc": 2.2,
+    "spectral_type": "K0 subgiant",
+    "teff_K": 5269,
+    "logg": 3.54,
+    "feh": -0.46
+  },
+  "test_E1_asas3_2004_step_and_controls": {
+    "n_gradeA_epochs": 522,
+    "pre_2004_mean_V": 12.6013,
+    "pre_2004_n": 205,
+    "post_2005_mean_V": 12.8531,
+    "post_2005_n": 243,
+    "step_mag": 0.2518,
+    "step_err": 0.008,
+    "step_snr": 31.5,
+    "three_same_field_controls_shifts_mag": [
+      0.002,
+      -0.009,
+      0.006
+    ],
+    "nearest_bright_G_lt_17_neighbor_arcsec": 45.2,
+    "verdict": "PASS \u2014 522 Grade-A ASAS-3 epochs (433 primary field) directly resolve a +0.252 +/- 0.008 mag (31.5 sigma) fading step in 2004 while 3 same-field controls shift <=0.009 mag."
+  },
+  "test_E2_gray_egress_2014_2026": {
+    "dBP_2014_2019": -0.558,
+    "dG_2014_2019": -0.534,
+    "dRP_2014_2019": -0.515,
+    "dW1_2014_2019": -0.373,
+    "dW2_2014_2019": -0.264,
+    "dW1_over_dG": 0.7,
+    "dW2_over_dG": 0.49,
+    "w1_minus_w2_2014_to_2026": [
+      0.166,
+      -0.02
+    ],
+    "neowise_full_w1_brightening_mag": -0.551,
+    "verdict": "PASS \u2014 Smooth gray egress across 2014-2026 (dW1/dG=0.70, dW2/dG=0.49 = 6-10x flatter than R_V=3.1 ISM dust) returning to a pure 5269 K photosphere in 2025-2026 SPHEREx DR1."
+  },
+  "test_E3_persistent_30yr_xrays": {
+    "rosat_1990_Lx_erg_s": 1.6e+31,
+    "rosat_offset_as": 6.9,
+    "erosita_2020_Lx_erg_s": 1.51e+31,
+    "erosita_offset_as": 2.3,
+    "erosita_det_like": 146.7,
+    "verdict": "PASS \u2014 X-ray luminosity stayed constant at L_X ~ 1.5e31 erg/s across 30 years (ROSAT 1990-91 -> eROSITA 2020), ruling out a transient egress turn-on."
+  },
+  "test_E4_sb1_and_pm_frame_shift_self_correction": {
+    "rv_dr3_kms": [
+      32.05,
+      17.34
+    ],
+    "rv_dr4_kms": [
+      42.25,
+      1.44
+    ],
+    "rv_renormalised_gof_dr4": 36.64,
+    "raw_dmu_dec_masyr": -0.102,
+    "local_18_stars_frame_shift_masyr": [
+      -0.053,
+      0.064
+    ],
+    "calibrated_pm_accel_sigma": 1.4,
+    "verdict": "PASS (SELF-CORRECTION!) \u2014 Spectroscopic binarity is firmly confirmed (RV GOF=36.64), while 18 local bright stars expose a -0.053 +/- 0.064 mas/yr DR3->DR4 frame shift that reduces astrometric acceleration to 1.4 sigma."
+  },
+  "openalex_2026_12_10": {
+    "5714152755501738368": 0,
+    "080229.6-191133": 0,
+    "080229.7-191128": 0,
+    "080230-1911.5": 0
+  }
+}

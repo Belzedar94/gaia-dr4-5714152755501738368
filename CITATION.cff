@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "Gaia DR4 5714152755501738368: A >=21-Year Multi-Step Nearly-Achromatic Dimming Event on an X-Ray-Luminous Spectroscopic Binary K0 Subgiant"
+message: "If you use this dataset, scripts, or manuscript, please cite it as below."
+type: dataset
+authors:
+  - family-names: "Jiménez Alba"
+    given-names: "David"
+    affiliation: "Independent Researcher, Spain"
+date-released: "2026-12-10"
+version: "1.0.0"
+license: "MIT"
