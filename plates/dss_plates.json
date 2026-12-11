@@ -1,0 +1,429 @@
+{
+ "target": {
+  "source_id": 5714152755501738368,
+  "gaia_dr3_g": 12.575,
+  "bp_rp": 1.45,
+  "dr3_synthetic": {
+   "b": 13.963,
+   "v": 12.969,
+   "r": 12.353,
+   "i": 11.66
+  },
+  "asas_bright_v": 12.601,
+  "asas_bright_v_err": 0.005,
+  "n_asas_bright": 205,
+  "dr3_minus_bright_v": 0.368,
+  "bright_level": {
+   "b": 13.595,
+   "v": 12.601,
+   "r": 11.985,
+   "i": 11.292
+  },
+  "neighbours_within_45arcsec": [
+   {
+    "source_id": 5714152755502365952,
+    "sep_arcsec": 14.6,
+    "g": 15.59
+   },
+   {
+    "source_id": 5714528066924037248,
+    "sep_arcsec": 16.4,
+    "g": 19.46
+   },
+   {
+    "source_id": 5714528071226055808,
+    "sep_arcsec": 19.5,
+    "g": 14.8
+   },
+   {
+    "source_id": 5714152759797295488,
+    "sep_arcsec": 21.2,
+    "g": 17.92
+   },
+   {
+    "source_id": 5714152003891093760,
+    "sep_arcsec": 22.0,
+    "g": 18.37
+   },
+   {
+    "source_id": 5714528071225990144,
+    "sep_arcsec": 22.4,
+    "g": 17.04
+   },
+   {
+    "source_id": 5714151999588104704,
+    "sep_arcsec": 28.2,
+    "g": 18.63
+   },
+   {
+    "source_id": 5714152003893752192,
+    "sep_arcsec": 30.4,
+    "g": 19.74
+   },
+   {
+    "source_id": 5714152755502368512,
+    "sep_arcsec": 30.4,
+    "g": 18.64
+   },
+   {
+    "source_id": 5714528071223372416,
+    "sep_arcsec": 30.5,
+    "g": 19.95
+   },
+   {
+    "source_id": 5714152755502357120,
+    "sep_arcsec": 35.3,
+    "g": 17.64
+   },
+   {
+    "source_id": 5714151999588098304,
+    "sep_arcsec": 38.8,
+    "g": 18.46
+   },
+   {
+    "source_id": 5714528066924042624,
+    "sep_arcsec": 39.1,
+    "g": 19.49
+   },
+   {
+    "source_id": 5714152755502345216,
+    "sep_arcsec": 42.1,
+    "g": 19.81
+   },
+   {
+    "source_id": 5714152003891092736,
+    "sep_arcsec": 43.2,
+    "g": 14.34
+   }
+  ]
+ },
+ "plates": {
+  "poss1_red": {
+   "series": "POSS-I E",
+   "plate": "0FIH",
+   "label": "E1010",
+   "emulsion": "103aE",
+   "filter": "plexi",
+   "exposure_min": 45.0,
+   "date_obs": "1954-03-26T03:38:00",
+   "jd_mid": 2434827.6565,
+   "yr": 1954.231,
+   "band": "R",
+   "pixel_arcsec": 1.7,
+   "peak_over_plate_max": 0.972,
+   "plate_mag": 11.084,
+   "err": 0.138,
+   "n_comp": 24,
+   "slope": 2.71,
+   "colour_coef": -0.04,
+   "comp_window_centre": 11.125,
+   "dmag_vs_dr3": 1.269,
+   "dmag_vs_bright": 0.901,
+   "comp_loo_resid": [
+    -0.094,
+    -0.048,
+    -0.076,
+    0.126,
+    -0.027,
+    -0.203,
+    -0.142,
+    -0.071,
+    -0.026,
+    0.02,
+    -0.078,
+    -0.02,
+    0.23,
+    0.275,
+    0.155,
+    -0.056,
+    0.002,
+    0.069,
+    -0.27,
+    -0.082,
+    0.317,
+    0.019,
+    0.088,
+    0.007
+   ],
+   "checks": {
+    "8arcsec": {
+     "plate_mag": 11.018,
+     "err": 0.182,
+     "n_comp": 20
+    },
+    "16arcsec": {
+     "plate_mag": 10.831,
+     "err": 0.24,
+     "n_comp": 16
+    }
+   }
+  },
+  "poss1_blue": {
+   "series": "POSS-I O",
+   "plate": "A3T4",
+   "label": "O1010",
+   "emulsion": "103aO",
+   "filter": "",
+   "exposure_min": 12.0,
+   "date_obs": "1954-03-26T04:22:00",
+   "jd_mid": 2434827.68,
+   "yr": 1954.231,
+   "band": "B",
+   "pixel_arcsec": 1.009,
+   "peak_over_plate_max": 0.965,
+   "plate_mag": 12.622,
+   "err": 0.155,
+   "n_comp": 25,
+   "slope": 2.57,
+   "colour_coef": -0.099,
+   "comp_window_centre": 12.64,
+   "dmag_vs_dr3": 1.341,
+   "dmag_vs_bright": 0.973,
+   "comp_loo_resid": [
+    -0.194,
+    0.381,
+    0.293,
+    -0.205,
+    -0.025,
+    -0.015,
+    -0.27,
+    -0.197,
+    -0.09,
+    0.01,
+    -0.117,
+    -0.076,
+    -0.084,
+    0.094,
+    0.11,
+    -0.034,
+    -0.074,
+    -0.071,
+    -0.024,
+    0.067,
+    -0.084,
+    0.182,
+    0.073,
+    0.071,
+    0.24
+   ],
+   "checks": {
+    "8arcsec": {
+     "plate_mag": 12.708,
+     "err": 0.098,
+     "n_comp": 23
+    },
+    "16arcsec": {
+     "plate_mag": 12.359,
+     "err": 0.231,
+     "n_comp": 23
+    }
+   }
+  },
+  "poss2ukstu_ir": {
+   "series": "SERC-I",
+   "plate": "A4ED",
+   "label": "I4786",
+   "emulsion": "IVN",
+   "filter": "RG715",
+   "exposure_min": 90.0,
+   "date_obs": "1979-01-20T13:51:00",
+   "jd_mid": 2443894.0771,
+   "yr": 1979.054,
+   "band": "I",
+   "pixel_arcsec": 1.009,
+   "peak_over_plate_max": 0.958,
+   "plate_mag": 11.023,
+   "err": 0.114,
+   "n_comp": 32,
+   "slope": 2.21,
+   "colour_coef": 0.015,
+   "comp_window_centre": 11.021,
+   "dmag_vs_dr3": 0.637,
+   "dmag_vs_bright": 0.269,
+   "comp_loo_resid": [
+    -0.058,
+    -0.118,
+    -0.058,
+    0.166,
+    -0.012,
+    -0.115,
+    -0.143,
+    0.276,
+    -0.107,
+    -0.084,
+    0.287,
+    0.025,
+    -0.05,
+    -0.052,
+    0.107,
+    -0.046,
+    -0.094,
+    0.084,
+    0.056,
+    0.058,
+    -0.079,
+    0.091,
+    -0.054,
+    -0.081,
+    -0.118,
+    -0.079,
+    0.234,
+    0.08,
+    -0.083,
+    -0.031,
+    0.021,
+    -0.002
+   ],
+   "checks": {
+    "8arcsec": {
+     "plate_mag": 10.979,
+     "err": 0.05,
+     "n_comp": 28
+    },
+    "16arcsec": {
+     "plate_mag": 10.737,
+     "err": 0.147,
+     "n_comp": 26
+    }
+   }
+  },
+  "poss2ukstu_blue": {
+   "series": "SERC-J",
+   "plate": "01Z4",
+   "label": "J4894",
+   "emulsion": "IIIaJ",
+   "filter": "GG395",
+   "exposure_min": 60.0,
+   "date_obs": "1979-03-27T10:11",
+   "jd_mid": 2443959.9243,
+   "yr": 1979.234,
+   "band": "B",
+   "pixel_arcsec": 1.7,
+   "peak_over_plate_max": 0.955,
+   "plate_mag": 13.388,
+   "err": 0.077,
+   "n_comp": 34,
+   "slope": 1.89,
+   "colour_coef": 0.259,
+   "comp_window_centre": 13.403,
+   "dmag_vs_dr3": 0.575,
+   "dmag_vs_bright": 0.207,
+   "comp_loo_resid": [
+    0.211,
+    -0.01,
+    -0.084,
+    0.053,
+    -0.049,
+    0.003,
+    -0.153,
+    0.063,
+    -0.001,
+    -0.026,
+    -0.016,
+    0.064,
+    0.011,
+    -0.044,
+    -0.056,
+    0.062,
+    -0.038,
+    0.025,
+    -0.044,
+    -0.119,
+    -0.045,
+    -0.029,
+    0.055,
+    0.024,
+    -0.018,
+    -0.159,
+    0.118,
+    0.149,
+    -0.064,
+    0.063,
+    0.001,
+    0.055,
+    0.035,
+    -0.078
+   ],
+   "checks": {
+    "8arcsec": {
+     "plate_mag": 13.343,
+     "err": 0.067,
+     "n_comp": 36
+    },
+    "16arcsec": {
+     "plate_mag": 13.174,
+     "err": 0.161,
+     "n_comp": 36
+    }
+   }
+  },
+  "poss2ukstu_red": {
+   "series": "AAO-SES R",
+   "plate": "A1LB",
+   "label": "OR16501",
+   "emulsion": "IIIaF",
+   "filter": "RG610",
+   "exposure_min": 67.0,
+   "date_obs": "1995-02-03T12:44:00",
+   "jd_mid": 2449752.0306,
+   "yr": 1995.092,
+   "band": "R",
+   "pixel_arcsec": 1.009,
+   "peak_over_plate_max": 0.95,
+   "plate_mag": 11.504,
+   "err": 0.1,
+   "n_comp": 32,
+   "slope": 2.22,
+   "colour_coef": -0.147,
+   "comp_window_centre": 11.534,
+   "dmag_vs_dr3": 0.849,
+   "dmag_vs_bright": 0.481,
+   "comp_loo_resid": [
+    -0.1,
+    0.244,
+    -0.066,
+    -0.007,
+    0.038,
+    -0.086,
+    -0.236,
+    -0.038,
+    -0.054,
+    -0.106,
+    -0.09,
+    0.04,
+    0.028,
+    0.173,
+    0.029,
+    -0.091,
+    0.152,
+    -0.19,
+    0.102,
+    -0.005,
+    -0.006,
+    -0.02,
+    -0.037,
+    -0.012,
+    -0.051,
+    0.009,
+    0.162,
+    0.053,
+    -0.011,
+    -0.064,
+    0.076,
+    0.056
+   ],
+   "checks": {
+    "8arcsec": {
+     "plate_mag": 11.529,
+     "err": 0.063,
+     "n_comp": 31
+    },
+    "16arcsec": {
+     "plate_mag": 11.316,
+     "err": 0.157,
+     "n_comp": 32
+    }
+   }
+  }
+ }
+}

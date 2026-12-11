@@ -11,5 +11,6 @@ A **`>= 21-year` (2004–2026) multi-step, nearly-achromatic optical and mid-IR 
 - **Zenodo Archive (Version DOI):** https://doi.org/10.5281/zenodo.25040263 (Concept DOI: https://doi.org/10.5281/zenodo.25040262)
 - **Skydex:** https://skydex.org/gaia-dr4-5714152755501738368
 - **Offline verification:** `python3 scripts/reproduce_all_numbers.py`
+- **Archival plates (1890-1995, DASCH + DSS):** [`plates/README.md`](plates/README.md): the star was B = 12.69 on Harvard plates from 1890 to 1954, 0.91 mag brighter than in 2000-2003, and had started to fade by 1979.
 
 ![Publication Figure 1](paper/fig1_5714152755501738368_paper.png)
